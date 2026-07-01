@@ -1,0 +1,451 @@
+canonical_identifier: bkk:krp/KR6v0390/v1
+canonical_location: https://kanripo.org/bkk/KR6v0390/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 唐會要、五代會要、明書、明會典選輯
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0092.xml
+    old_id: B17n0092
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0390_000.yaml, hash: 'sha256:3ab295a12c4e55a2be25dc1934d32196cc042257a4f062d9ca01f4ae0abd2e42'}
+  - {seq: 1, filename: KR6v0390_001.yaml, hash: 'sha256:73068a12c293a38304f7d9756c594450d0d9d671633ff363797bc1909e1e3633'}
+  - {seq: 2, filename: KR6v0390_002.yaml, hash: 'sha256:efaf90e0716002b9ee1330995b187c83a280d30b3299c2cf7bbb3903344bedbe'}
+  - {seq: 3, filename: KR6v0390_003.yaml, hash: 'sha256:2ecac92fea3f064847d5295d5f56c90af3d29c4165cc2016fbee1d68a4762be8'}
+  - {seq: 4, filename: KR6v0390_004.yaml, hash: 'sha256:89288566bd879820bd807404286114fd1926996ee2e69023163be01c9a4274b8'}
+  - {seq: 5, filename: KR6v0390_005.yaml, hash: 'sha256:097c941dd836280527e219a1889bef8e0108b589ddab13abf52e5902ee4cdc2a'}
+  - {seq: 6, filename: KR6v0390_006.yaml, hash: 'sha256:81f91badc878b226f0f63b2f5b744be4077fdbe3beeba1a63ad694baf94f44de'}
+  - {seq: 7, filename: KR6v0390_007.yaml, hash: 'sha256:d415cc83c5dd61668c53abff4079f90a0d8e8b22d60c3f35f66e93ca43900b19'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0390_001.markers.yaml, hash: 'sha256:8298b4cc9c85dbcb1965d4009ee21b7e4ac95a9d1de02b94429d2a71e85965ee'}
+  - {seq: 2, role: markers, filename: assets/KR6v0390_002.markers.yaml, hash: 'sha256:d5576441a473ae9114c7f78c331efdc0746567f0bbada011f8eeb4d0869adde2'}
+  - {seq: 3, role: markers, filename: assets/KR6v0390_003.markers.yaml, hash: 'sha256:d3b0b0d48876bfd6ac138d3f2486930ea665e53d4f2cded1f9fb5605edea7af0'}
+  - {seq: 4, role: markers, filename: assets/KR6v0390_004.markers.yaml, hash: 'sha256:a73965d7d2a170305740ba11f3113e1fcc8e948c0b28f2eecbe010350e34f604'}
+  - {seq: 5, role: markers, filename: assets/KR6v0390_005.markers.yaml, hash: 'sha256:7312f7458e8c023e1466e789a9f40d1da2b72b10cb32acabf2f650a5c50870c8'}
+  - {seq: 6, role: markers, filename: assets/KR6v0390_006.markers.yaml, hash: 'sha256:083a0214a175b669176f8254d22bf4d618c2657acb0f207b17676df3b74ec2b6'}
+  - {seq: 7, role: markers, filename: assets/KR6v0390_007.markers.yaml, hash: 'sha256:881a8292cbe360c534a03f75de608d9e0296648bc696aecfc65f1d65d151e214'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0390_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 唐會要
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0390_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 3015
+  label: 唐會要卷四十七
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0390_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 議釋教上
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0390_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 5724
+  label: 唐會要卷四十八
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0390_B_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 議釋教下
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0390_B_002-mulu-2
+    span:
+    - body
+    - 1004
+    - 1004
+  label: 寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 3440
+  label: 唐會要卷四十九
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 像
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-2
+    span:
+    - body
+    - 1069
+    - 1069
+  label: 僧道立位
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-3
+    span:
+    - body
+    - 1184
+    - 1184
+  label: 僧尼所隸
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-4
+    span:
+    - body
+    - 1597
+    - 1597
+  label: 雜錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-5
+    span:
+    - body
+    - 2324
+    - 2324
+  label: 燃燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-6
+    span:
+    - body
+    - 2698
+    - 2698
+  label: 病坊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-7
+    span:
+    - body
+    - 3093
+    - 3093
+  label: 僧籍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-8
+    span:
+    - body
+    - 3204
+    - 3204
+  label: 大秦寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0390_B_003-mulu-9
+    span:
+    - body
+    - 3344
+    - 3344
+  label: 摩尼寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0390_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 2037
+  label: 唐會要卷五十
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0390_B_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 尊崇道教
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0390_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 2881
+  label: 五代會要卷十二
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0390_B_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 五代會要
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0390_B_005-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0390_B_005-mulu-3
+    span:
+    - body
+    - 717
+    - 717
+  label: 燃燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0390_B_005-mulu-4
+    span:
+    - body
+    - 798
+    - 798
+  label: 雜錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0390_B_006-juan-start
+    span:
+    - body
+    - 0
+    - 6164
+  label: 明書卷一百六十
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0390_B_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 明書
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0390_B_006-mulu-2
+    span:
+    - body
+    - 4
+    - 4
+  label: 異教傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0390_B_006-mulu-3
+    span:
+    - body
+    - 294
+    - 294
+  label: 金碧峯月庭宗泐來復永隆哈立麻溥洽板的達姚廣孝李贄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0390_B_006-mulu-4
+    span:
+    - body
+    - 4624
+    - 4624
+  label: 西蕃
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-juan-start
+    span:
+    - body
+    - 0
+    - 11427
+  label: 明會典卷之一百四
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 明會典
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 僧道
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-3
+    span:
+    - body
+    - 2253
+    - 2253
+  label: 附錄：我國傳統史籍中佛教專篇史料之檢討
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-4
+    span:
+    - body
+    - 2274
+    - 2274
+  label: 一、正史
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-5
+    span:
+    - body
+    - 2790
+    - 2790
+  label: 一、魏書
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-6
+    span:
+    - body
+    - 3449
+    - 3449
+  label: 二、其他正史中之佛教專傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-7
+    span:
+    - body
+    - 6955
+    - 6955
+  label: 二、其他重要史籍之檢討
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-8
+    span:
+    - body
+    - 8507
+    - 8507
+  label: 三、正統史學著述忽視佛教史實的原因
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-9
+    span:
+    - body
+    - 9062
+    - 9062
+  label: 一、儒家正統主義的影響
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-10
+    span:
+    - body
+    - 10066
+    - 10066
+  label: 二、民族意識的影響
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-11
+    span:
+    - body
+    - 10653
+    - 10653
+  label: 三、史料來源的問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0390_B_007-mulu-12
+    span:
+    - body
+    - 10946
+    - 10946
+  label: 四、結論
+  type: mulu
+  level: 1
+hash: sha256:0a3cdbae101fa7eb907be2580738c73404a0f6d46606ab693d84b7e7d69222af
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

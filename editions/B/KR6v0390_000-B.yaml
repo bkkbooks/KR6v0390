@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0390/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: 其他, offset: 0, content: 唐會要, id: KR6v0390_B_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唐會要、五代會要、明書、明會典選輯
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0092.xml
+    old_id: B17n0092
+hash: sha256:3ab295a12c4e55a2be25dc1934d32196cc042257a4f062d9ca01f4ae0abd2e42
